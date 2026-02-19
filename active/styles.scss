@@ -1,0 +1,17 @@
+// =============================================================================
+// Styles Entry Point
+// =============================================================================
+// Only files imported here are compiled. Every import in this file is in use.
+// To add a component, copy it from library/components/ and add its import below.
+// =============================================================================
+
+// Base — always included
+@import '../base/scss/vars';
+@import '../base/scss/typography';
+@import '../base/scss/global';
+
+// Theme-specific
+// @import 'scss/theme';
+
+// Components — add imports here as components are activated
+// @import 'component-name/component-name';

@@ -1,0 +1,40 @@
+// =============================================================================
+// Variables
+// =============================================================================
+// Update these values at the start of every new project.
+// All other SCSS files reference these — change here, changes everywhere.
+// =============================================================================
+
+// Colours
+$color-primary:       #000000;
+$color-secondary:     #ffffff;
+$color-accent:        #000000;
+$color-text:          #333333;
+$color-text-light:    #666666;
+$color-background:    #ffffff;
+$color-border:        #e0e0e0;
+
+// Typography
+$font-primary:        'Helvetica Neue', Helvetica, Arial, sans-serif;
+$font-secondary:      Georgia, serif;
+$font-size-base:      16px;
+$line-height-base:    1.5;
+
+// Spacing
+$spacing-xs:          4px;
+$spacing-sm:          8px;
+$spacing-md:          16px;
+$spacing-lg:          24px;
+$spacing-xl:          48px;
+$spacing-xxl:         96px;
+
+// Breakpoints
+$breakpoint-sm:       576px;
+$breakpoint-md:       768px;
+$breakpoint-lg:       992px;
+$breakpoint-xl:       1200px;
+$breakpoint-xxl:      1400px;
+
+// Layout
+$max-width:           1440px;
+$gutter:              20px;
